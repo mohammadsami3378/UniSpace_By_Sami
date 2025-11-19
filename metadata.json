@@ -1,0 +1,5 @@
+{
+  "name": "UniSpace - Smart Campus Booking",
+  "description": "A comprehensive, real-time facility booking system for universities allowing students, faculty, and admin to manage spaces with AI-powered assistance and QR access control.",
+  "requestFramePermissions": []
+}
